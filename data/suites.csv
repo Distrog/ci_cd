@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","133","GET-запрос с query-параметрами","tests","2026-12-20","passed","2026-12-20","","test_echo","",""
+"","79","POST-запрос с query-параметрами и JSON-телом","tests","2026-12-20","passed","2026-12-20","","test_echo","",""
+"","84","GET-запрос с query-параметрами и JSON-телом","tests","2026-12-20","passed","2026-12-20","","test_echo","",""
+"","98","Отправка POST-запроса на эндпоинт /get","tests","2026-12-20","passed","2026-12-20","","test_echo","",""
+"","90","POST-запрос с отправкой файла test.txt","tests","2026-12-20","passed","2026-12-20","","test_echo","",""
